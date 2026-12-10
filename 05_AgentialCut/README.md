@@ -1,5 +1,7 @@
 # NOW: #05 - Agential Cut
 
+![Agential Cut](img/agential_cut.jpg)
+
 ## Description
 
 This timepiece enacts the quantum philosophy of Karen Barad, visualizing time not as a linear flow, but as the active "mattering" of space. It rejects numbers in favor of a structuralist investigation into density, angle, and interference.

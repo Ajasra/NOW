@@ -1,5 +1,7 @@
 # NOW: #06 — Re-Entry
 
+![Re-Entry](img/reentry.jpg)
+
 > *"Draw a distinction. Call it the first distinction. Call the space in which it is drawn the space severed or cloven by the distinction."*  
 > — George Spencer-Brown, *Laws of Form*
 
