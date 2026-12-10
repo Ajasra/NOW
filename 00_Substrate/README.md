@@ -1,6 +1,6 @@
 # NOW: #00 - Substrate
 
-![Substrate](substrate.jpg)
+![Substrate](img/substrate.jpg)
 
 ## Description
 
