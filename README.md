@@ -10,6 +10,8 @@ Time is a constant partner in our lives, yet it becomes less fundamental the mor
 
 In exploring these multifaceted interpretations, "NOW" prompts us to consider time not merely as a linear dimension but as a dynamic force that shapes and is shaped by our consciousness. It invites viewers to look beyond the obvious, to peer through the zero, and see the world anew.
 
+> *"If you look at zero you see nothing; but look through it and you will see the world."* — Robert Kaplan, *The Nothing That Is: A Natural History of Zero*
+
 ---
 
 The "NOW" series consists of 17 watches, each representing a unique facet of time. The decision to create 17 pieces is intentional. As a prime number, 17 is indivisible by any other number except itself and one, symbolizing uniqueness and integrity. This mirrors the nature of time—an indivisible continuum that, despite its universal presence, remains fundamentally unique in each moment we experience.
@@ -29,7 +31,7 @@ The "NOW" series consists of 17 watches, each representing a unique facet of tim
 2. [Balance](02_Balance/) / 2024
 3. [Sagacity](03_Sagacity/) / 2024
 4. [Aion](04_Aion/) / 2024
-5. [Spacetimemattering](05_Spacetimemattering/) / 2024
+5. [Agential Cut](05_AgentialCut/) / 2025
 6. [Re-Entry](06_Re-Entry/) / 2025
 7. ...
 8. ...

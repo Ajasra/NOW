@@ -255,8 +255,6 @@ In a static universe, all distinctions resolve immediately into presence or void
 The 200×200 electrophoretic membrane rejects numeric registration. The hour is indicated by the position and structure of the primary distinction cleaving the space. Minutes travel along a transverse crossing rail as an advancing electrophoretic square, trailing a fading wake of ghosted past crossings. By locking out global screen clears, the physical hysteresis of the e-ink capsules captures the sediment of prior states—the screen physically remembers the calculations that brought it to the present.
 
 Crucially, the system requires the observer to complete its circuit. When resting still, the calculation condenses into static equilibrium. The moment the wearer lifts their wrist to look, their motion acts as an agential cut—re-introducing the paradox and forcing the display to resume its temporal oscillation.
-
-S#ID 7A19F4C0 / 84978k_P6-260412
 ```
 
 ---
