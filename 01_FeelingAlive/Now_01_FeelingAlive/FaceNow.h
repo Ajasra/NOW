@@ -1,6 +1,6 @@
-#define BIRTHDAY_Y 1988
-#define BIRTHDAY_M 5
-#define BIRTHDAY_D 10
+#define BIRTHDAY_Y 1990  // Set your birth year
+#define BIRTHDAY_M 1     // Set your birth month
+#define BIRTHDAY_D 1     // Set your birth day
 #define TARGET_WEEKS 4000
 #define TARGET_Y 2024
 #define TARGET_M 8

@@ -1,6 +1,6 @@
 # NOW
 
-![NOW Project](img/main.png)
+![NOW Project](img/MAIN.png)
 
 ## Concept
 
@@ -24,12 +24,13 @@ The "NOW" series consists of 17 watches, each representing a unique facet of tim
 4. Follow the instructions for each watch to adjust settings if needed.
 
 ### Models
-1. [Feeling Alive](/01_FeelingAlive/) / 2024
-2. [Balance](/02_Balance/) / 2024
-3. [Sagacity](/03_Sagacity/) / 2024
-4. ...
-5. ...
-6. ...
+0. [Substrate](00_Substrate/) / 2024
+1. [Feeling Alive](01_FeelingAlive/) / 2024
+2. [Balance](02_Balance/) / 2024
+3. [Sagacity](03_Sagacity/) / 2024
+4. [Aion](04_Aion/) / 2024
+5. [Spacetimemattering](05_Spacetimemattering/) / 2024
+6. [Re-Entry](06_Re-Entry/) / 2025
 7. ...
 8. ...
 9. ...

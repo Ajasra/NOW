@@ -1,3 +1,23 @@
+# Local / custom variants (not published to main repo)
+variants/
+
+# Working / uncurated screenshots
 01_FeelingAlive/img/now*
 02_Balance/img/now*
 03_Sagacity/img/now*
+
+# Build artifacts & compiled binaries
+*.bin
+*.elf
+*.map
+build/
+
+# IDE & editor files
+.theia/
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
