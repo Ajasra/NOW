@@ -25,6 +25,16 @@ The "NOW" series consists of 17 watches, each representing a unique facet of tim
     - And version 1.4.9 of the Watchy library.
 4. Follow the instructions for each watch to adjust settings if needed.
 
+## Related Repositories
+
+| Part | GitHub | Local Folder | Key Paths for Watchfaces |
+| --- | --- | --- | --- |
+| **Firmware (this repo)** | [Ajasra/NOW](https://github.com/Ajasra/NOW) | `F:\01_PROJECTS\331_NOW\arduino` | `XX_Name/Now_XX/`, `XX_Name/img/`, `XX_Name/README.md` |
+| **p5.js Studio Simulator** | [Ajasra/NOW_p5_preview](https://github.com/Ajasra/NOW_p5_preview) | `F:\01_PROJECTS\331_NOW\p5\studio` | `faces/XX_name.js`, `index.html`, `tests/`, `WATCHFACE_PROTOCOL.md` |
+| **Live Exhibition Website** | [Ajasra/now.vasily.onl](https://github.com/Ajasra/now.vasily.onl) ([now.vasily.onl](https://now.vasily.onl)) | `D:\01_GIT\02_SITES\now.vasily.onl` | `lib/models.ts`, `lib/watchy-engine/faces/XX_name.ts`, `lib/watchy-engine/index.ts`, `public/projects/X/` |
+
+When adding or updating a watch face, keep the geometry, `defaultDarkMode`, images, year, and description synced across all three repos.
+
 ### Models
 0. [Substrate](00_Substrate/) / 2024
 1. [Feeling Alive](01_FeelingAlive/) / 2024
