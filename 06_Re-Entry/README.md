@@ -1,5 +1,7 @@
 # NOW: #06 — Re-Entry (*The return stroke*)
 
+![Re-Entry](img/reentry.jpg)
+
 *Did the paradox produce time, or did we introduce time to escape the paradox?*
 
 > *"Draw a distinction. Call it the first distinction. Call the space in which it is drawn the space severed or cloven by the distinction."*  
@@ -29,6 +31,12 @@ The firmware renders the mark, alternating return stroke, and minute square dire
 - **Coincidence:** When hour and minute meet, the single 25×25 square with an inverted corner cutout gives both readings.
 - **Digital info view:** Press **Up** for 12-hour time (`AM`/`PM`), date (`DD.MM.YYYY`), battery level, and `S#ID`.
 
+| Complete (04:30) | Absent (04:11) | Coincidence (04:20, held-ghost preview) |
+| --- | --- | --- |
+| ![Complete return stroke at 04:30](img/reentry.jpg) | ![Absent return stroke at 04:11](img/reentry_absent.jpg) | ![Coincidence at 04:20 with illustrative e-ink ghosting](img/reentry_2.jpg) |
+
+*Note: `04:30` and `04:11` show the exact 1-bit white-on-black Watchy output. `04:20` adds an illustrative 18% ghost layer of `04:10–04:19` to represent panel retention; the firmware itself draws only the active 1-bit frame.*
+
 ## Sketch & Controls
 
 The current Watchy sketch lives in [Now_06/](Now_06/) ([Now_06.ino](Now_06/Now_06.ino) and [ReturnStroke.h](Now_06/ReturnStroke.h)). See [Now_06/README.md](Now_06/README.md) for Arduino IDE build settings and customization options.
@@ -54,8 +62,4 @@ The current Watchy sketch lives in [Now_06/](Now_06/) ([Now_06.ino](Now_06/Now_0
 
 ## Earlier Prototype Archive
 
-The earlier #06 prototype (*Intersecting Hook & Re-Entrant Ghost Wave*, which rotated quadrants every 3 hours with a 1 px crossing rail and stochastic ghost tail) has been archived locally in `Now_06_old/` (excluded via `.gitignore`). Its concept renders remain in `img/`:
-
-| Earlier #06 render | Earlier #06 quadrant / ghost study |
-| --- | --- |
-| ![Earlier Re-Entry render](img/reentry.jpg) | ![Earlier Re-Entry ghost study](img/reentry_2.jpg) |
+The earlier #06 prototype (*Intersecting Hook & Re-Entrant Ghost Wave*, which rotated quadrants every 3 hours with a 1 px crossing rail and stochastic ghost tail) is archived locally in `Now_06_old/` (excluded via `.gitignore`). Its prior renders remain in git history.
