@@ -1,6 +1,9 @@
 # Local / custom variants (not published to main repo)
 variants/
 
+# Archived prior versions (kept locally only)
+*_old
+
 # Working / uncurated screenshots
 01_FeelingAlive/img/now*
 02_Balance/img/now*
